@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Secrets — NEVER commit API keys
+.env
+*.env
+secrets.py
+
+# sentence-transformers model cache
+.cache/
+models/
+
+# ChromaDB persistence (if ever enabled)
+chroma_db/
+*.chroma
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dataset — PDF not included (see README for source)
+Dataset/*.pdf
